@@ -1,13 +1,13 @@
 baseURL = "https://ajsbeckett.github.io/"
 locale = "en-US"
 disableKinds = ["taxonomy", "term"]
-title = "Your Name"
+title = "Alexander JS Beckett"
 
 [params]
-  tagline = "A short line about who you are."
-  email = "you@example.com"
-  github = "YOUR-USERNAME"
-  authorName = "Your Name"   # bolded in author lists
+  tagline = "Alexander JS Beckett"
+  email = "ajsbeckett@berkeley.edu"
+  github = "ajsbeckett"
+  authorName = "Alexander Beckett"   # bolded in author lists
 
 [[menus.main]]
   name = "Home"
