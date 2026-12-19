@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="{{ site.Language.Locale }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ site.Title }}</title>
+  <style>
+    body { max-width: 40rem; margin: 4rem auto; padding: 0 1.25rem;
+           font: 18px/1.6 system-ui, sans-serif; color: #222; background: #fdfdfb; }
+    h1 { margin-bottom: .2rem; }
+    .tagline { color: #666; margin-top: 0; }
+    a { color: #2563eb; }
+    footer { margin-top: 3rem; font-size: .9rem; color: #777; }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e5e5e5; background: #141414; } .tagline, footer { color: #999; } a { color: #7aa7ff; }
+    }
+    nav { margin-bottom: 2.5rem; } nav a { margin-right: 1rem; text-decoration: none; }
+    nav a.active { font-weight: 600; text-decoration: underline; }
+    .pub { margin: 0 0 1.4rem; } .pub-title { font-weight: 600; }
+    .pub-authors, .pub-venue { font-size: .95rem; }
+    .pub-links a { font-size: .85rem; margin-right: .6rem; border: 1px solid currentColor;
+                   border-radius: 4px; padding: 0 .35rem; text-decoration: none; }
+    .pub-year { margin-top: 2rem; font-size: 1.1rem; color: #888; }
+  </style>
+</head>
+<body>
+  <nav>
+    {{ $current := . }}
+    {{ range site.Menus.main }}<a href="{{ .URL | relURL }}"{{ if or ($current.IsMenuCurrent "main" .) (eq ($current.RelPermalink) (.URL | relURL)) }} class="active"{{ end }}>{{ .Name }}</a>{{ end }}
+  </nav>
+  {{ block "main" . }}{{ end }}
+  <footer>
+    {{ with site.Params.email }}<a href="mailto:{{ . }}">Email</a>{{ end }}
+    {{ with site.Params.github }} · <a href="https://github.com/{{ . }}">GitHub</a>{{ end }}
+  </footer>
+</body>
+</html>

@@ -1,0 +1,14 @@
+# Add one entry per paper, newest first. Only title, authors, venue and year are required.
+- title: "A Very Interesting Paper About Something Important"
+  authors: "Your Name, Coauthor One, Coauthor Two"
+  venue: "Journal of Important Things"
+  year: 2026
+  pdf: "https://example.com/paper.pdf"
+  doi: "10.1234/example.5678"
+  code: "https://github.com/YOUR-USERNAME/project"
+
+- title: "An Earlier Paper on a Related Topic"
+  authors: "Coauthor One, Your Name"
+  venue: "Proceedings of the Conference on Things (CoT)"
+  year: 2025
+  pdf: "https://example.com/earlier.pdf"

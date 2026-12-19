@@ -1,0 +1,19 @@
+baseURL = "https://YOUR-USERNAME.github.io/"
+locale = "en-US"
+disableKinds = ["taxonomy", "term"]
+title = "Your Name"
+
+[params]
+  tagline = "A short line about who you are."
+  email = "you@example.com"
+  github = "YOUR-USERNAME"
+  authorName = "Your Name"   # bolded in author lists
+
+[[menus.main]]
+  name = "Home"
+  url = "/"
+  weight = 1
+[[menus.main]]
+  name = "Publications"
+  url = "/publications/"
+  weight = 2
