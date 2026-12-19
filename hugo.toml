@@ -1,4 +1,4 @@
-baseURL = "https://YOUR-USERNAME.github.io/"
+baseURL = "https://ajsbeckett.github.io/"
 locale = "en-US"
 disableKinds = ["taxonomy", "term"]
 title = "Your Name"
