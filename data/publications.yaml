@@ -11,3 +11,11 @@
   venue: "Mag Res Medicine"
   year: 2025
   doi: "https://doi.org/10.1002/mrm.30523"
+
+- type: abstract
+  title: "Whole-brain, cerebral blood volume weighted imaging optimized for the study of cortical networks on NexGen 7T scanner"
+  authors: "Alexander Beckett, Suvi Häkkinen, Erica B Walker, Oleksandr Khegai, An T. Vu, Renzo Huber, David Feinberg"
+  venue: "2026 ISMRM-ISMRT Annual Meeting and Exhibition, Cape Town, South Africa"
+  year: 2026
+  slides: "https://..."   # optional
+  poster: "https://..."   # optional
