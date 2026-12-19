@@ -1,14 +1,13 @@
 # Add one entry per paper, newest first. Only title, authors, venue and year are required.
-- title: "A Very Interesting Paper About Something Important"
-  authors: "Your Name, Coauthor One, Coauthor Two"
-  venue: "Journal of Important Things"
-  year: 2026
+- title: "Next-generation MRI scanner designed for ultra-high-resolution human brain imaging at 7 Tesla"
+  authors: "David A. Feinberg, Alexander Beckett, An T. Vu, Jason Stockmann, Laurentius Huber, Samantha Ma, Sinyeob Ahn, Kawin Setsompop, Xiaozhi Cao, Suhyung Park, Chunlei Liu, Lawrence L. Wald, Jonathan R. Polimeni, Azma Mareyam, Bernhard Gruber, Rüdiger Stirnberg, Congyu Liao, Essa Yacoub, Mathias Davids, Paul Bell, Elmar Rummert, Michael Koehler, Andreas Potthast, Ignacio Gonzalez-Insua, Stefan Stocker, Shajan Gunamony, Peter Dietz"
+  venue: "Nature Methods"
+  year: 2023
   pdf: "https://example.com/paper.pdf"
-  doi: "10.1234/example.5678"
-  code: "https://github.com/YOUR-USERNAME/project"
+  doi: "https://doi.org/10.1038/s41592-023-02068-7"
 
-- title: "An Earlier Paper on a Related Topic"
-  authors: "Coauthor One, Your Name"
-  venue: "Proceedings of the Conference on Things (CoT)"
+- title: "Reassessment of peripheral nerve stimulation thresholds for the Impulse model‐optimized asymmetric head gradient coil"
+  authors: "David A. Feinberg, Samantha J. Ma, Erica Walker, Alexander Beckett, Dominik Rattenbacher, Elmar Rummert, Peter Dietz, Mathias Davids, Nicolas Boulant"
+  venue: "Mag Res Medicine"
   year: 2025
-  pdf: "https://example.com/earlier.pdf"
+  doi: "https://doi.org/10.1002/mrm.30523"
