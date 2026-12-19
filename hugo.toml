@@ -7,7 +7,7 @@ title = "Alexander JS Beckett"
   tagline = "Alexander JS Beckett"
   email = "ajsbeckett@berkeley.edu"
   github = "ajsbeckett"
-  authorName = "Alexander Beckett"   # bolded in author lists
+  authorName = "AJS Beckett"   # bolded in author lists
 
 [[menus.main]]
   name = "Home"
