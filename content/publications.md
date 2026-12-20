@@ -3,4 +3,4 @@ title: "Publications"
 layout: "publications"
 ---
 
-Selected papers. See also my [Google Scholar](https://scholar.google.com) profile.
+See also my [Google Scholar](https://scholar.google.com/citations?user=o5aTiWgAAAAJ&hl=en&authuser=1) profile.
