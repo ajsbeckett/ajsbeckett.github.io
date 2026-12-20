@@ -1,6 +1,6 @@
 # Publications for Alex Beckett, from Google Scholar (Dec 2026).
 # type: paper or abstract. Optional link fields: pdf, doi, code, slides, poster.
-# Author lists ending in "et al." were shortened by Google Scholar.
+# Author lists ending in "et al." were shortened by Google Scholar (your name appears in every list).
 
 - type: paper
   title: Next Generation 7 Tesla Arterial Spin Labeling With Rotated Spiral Acquisition Enables Mesoscale Resolution in 3D Brain Perfusion and Functional MRI
@@ -25,7 +25,7 @@
 
 - type: paper
   title: Multiphasic myelination and dendritic growth modulate qMRI signals in human visual cortex
-  authors: CM Bacmeister, VS Natu, A Rezai, S Tung, C Tyagi, X Yan, K Braun, et al.
+  authors: CM Bacmeister, VS Natu, A Rezai, S Tung, C Tyagi, X Yan, K Braun, M Mui, C Liao, N Wang, X Cao, H Wu, P Johansson, A Enejder, AJS Beckett, E Walker, DA Feinberg, K Setsompop, M Paredes, K Grill-Spector
   venue: bioRxiv (preprint)
   year: 2026
   doi: 10.64898/2026.05.03.722280
@@ -39,7 +39,7 @@
 
 - type: paper
   title: Short-term gradient imperfections in high-resolution EPI lead to Fuzzy Ripple artifacts
-  authors: L Huber, R Stirnberg, AT Morgan, DA Feinberg, P Ehses, L Knudsen, et al.
+  authors: L Huber, R Stirnberg, AT Morgan, DA Feinberg, P Ehses, L Knudsen, OF Gulban, K Koiso, I Gephart, S Swegle, SG Wardle, AS Persichetti, AJS Beckett, T Stöcker, N Boulant, BA Poser, PA Bandettini
   venue: Magnetic Resonance in Medicine 94 (2), 571–587
   year: 2025
   doi: 10.1002/mrm.30489
@@ -95,10 +95,10 @@
 
 - type: paper
   title: A 128-channel receive array for cortical brain imaging at 7 T
-  authors: B Gruber, JP Stockmann, A Mareyam, B Keil, B Bilgic, Y Chang, et al.
+  authors: B Gruber, JP Stockmann, A Mareyam, B Keil, B Bilgic, Y Chang, E Kazemivalipour, AJS Beckett, AT Vu, DA Feinberg, LL Wald
   venue: Magnetic Resonance in Medicine 90 (6), 2592–2607
   year: 2023
-  doi: 10.1002/mrm.29893
+  doi: 10.1002/mrm.29798
 
 - type: paper
   title: Peripheral nerve stimulation informed design of a high-performance asymmetric head gradient coil
@@ -180,13 +180,13 @@
 - type: abstract
   title: Functional imaging of hippocampal layers using VASO on the Next Generation (NexGen) 7T
   authors: S Häkkinen, AJS Beckett, E Walker, L Huber, DA Feinberg
-  venue: Proceedings of ISMRM, 2338
+  venue: ISMRM
   year: 2025
 
 - type: abstract
   title: Acquisition Optimization of Ultra-High Resolution Diffusion MRI for the Next-Generation 7T scanner
   authors: AT Vu, AV Avram, E Walker, KG Schilling, KN Magdoom, AJS Beckett, et al.
-  venue: Proceedings of ISMRM 33
+  venue: ISMRM
   year: 2025
 
 - type: abstract
@@ -203,7 +203,7 @@
 
 - type: abstract
   title: Universal Pulses Enable a One-Hour Clinical Neuroimaging Protocol at Submillimeter Resolution on the NextGen 7T
-  authors: E Walker, AT Vu, P Mukherjee, N Boulant, V Gras, F Mauconduit, et al.
+  authors: E Walker, AT Vu, P Mukherjee, N Boulant, V Gras, F Mauconduit, A Massire, P Krahn, C Liu, AJS Beckett, DA Feinberg
   venue: ISMRM
   year: 2025
 
@@ -234,76 +234,85 @@
 - type: abstract
   title: Evaluation of performance gains combining high-density receive arrays with transceiver arrays for brain imaging at 7T
   authors: S Gunamony, AJS Beckett, N Boulant, DA Feinberg
-  venue: Proceedings of the 33rd Annual Meeting of ISMRM, Singapore, 3751
+  venue: ISMRM
   year: 2024
 
 - type: abstract
   title: Submillimeter Whole-Brain VASO fMRI using a View-Sharing with Temporal Random Walk at 7 Tesla
   authors: S Park, S Häkkinen, AJS Beckett, E Walker, S Ma, DA Feinberg
+  venue: ISMRM
   year: 2024
 
 - type: abstract
   title: Impact of third order shim coils on gradient-magnet interactions and gradient waveform fidelity
   authors: N Boulant, C Le Ster, A Amadon, G Aubert, AJS Beckett, J Belorgey, et al.
+  venue: ISMRM
   year: 2024
 
 - type: abstract
   title: Reducing acoustic noise in head-only scanners with padding on the RF coil
   authors: N Boulant, E Walker, SJ Ma, AJS Beckett, AT Vu, S Gunamony, et al.
+  venue: ISMRM
   year: 2024
 
 - type: abstract
   title: Comparison at 7T of the Impulse head gradient and whole-body SC72 gradient transfer functions
   authors: C Le Ster, F Mauconduit, AT Vu, S Feizollah, CL Tardif, AJS Beckett, et al.
+  venue: ISMRM
   year: 2024
 
 - type: abstract
   title: 'Low spatial-frequency ripple artifacts in layer-fMRI EPI: Identification, cause, and mitigation strategies with Dual-polarity readout'
-  authors: R Huber, R Stirnberg, D Feinberg, S Moeller, E Yacoub, FD Martino, S Ma, et al.
-  venue: ISMRM, 1149
+  authors: R Huber, R Stirnberg, DA Feinberg, S Moeller, E Yacoub, F De Martino, S Ma, P Ehses, OF Gulban, JR Polimeni, K Koiso, T Morgan, I Gephart, E Ma, A Persichetti, AJS Beckett, T Stöcker, BA Poser
+  venue: ISMRM
   year: 2023
 
 - type: abstract
   title: 'Rapid mesoscale 3D whole-brain MRF in the Next-Generation 7T brain scanner: challenges and advantages'
   authors: X Cao, C Liao, AJS Beckett, A Vu, S Ma, S Schauman, SS Iyer, M Yurt, et al.
+  venue: ISMRM
   year: 2023
 
 - type: abstract
   title: Pushing limits of spatial resolution in 3D EPI for fMRI on the NexGen 7T scanner
   authors: AJS Beckett, SJ Ma, AT Vu, DA Feinberg
-  venue: Proceedings of the 31st Annual Meeting of ISMRM
+  venue: ISMRM
   year: 2023
 
 - type: abstract
   title: Whole brain layer-fMRI on the NexGen 7T scanner with high performance gradients and 64-channel receiver array
   authors: AJS Beckett, R Huber, SJ Ma, S Häkkinen, S Gunamony, DA Feinberg
-  venue: Proceedings of the 31st Annual Meeting of ISMRM
+  venue: ISMRM
   year: 2023
 
 - type: abstract
   title: Whole-Brain Sub-Millimeter Resolution fMRI using 3D EPI Accelerated with Temporal Random Walk
   authors: S Park, AJS Beckett, S Häkkinen, S Ma, DA Feinberg
+  venue: ISMRM
   year: 2023
 
 - type: abstract
   title: Performance Evaluation of a 128-Channel head-only Receiver array at 7 Tesla
   authors: B Gruber, JP Stockmann, A Mareyam, Y Chang, B Keil, B Bilgic, AJS Beckett, et al.
+  venue: ISMRM
   year: 2023
 
 - type: abstract
   title: Utilizing High Performance Gradients to Image Human Brain Arterial Vasculature with High Resolution 7T Time-of-flight MR Angiography
   authors: SJ Ma, AJS Beckett, G Laub, DA Feinberg
+  venue: ISMRM
   year: 2023
 
 - type: abstract
   title: Multi-Echo EPI performed on NexGen 7T scanner increases spatial resolution and shortens TE
   authors: AJS Beckett, AT Vu, SJ Ma, E Yacoub, DA Feinberg
+  venue: ISMRM
   year: 2023
 
 - type: abstract
   title: Sub-0.1 microliter CBV fMRI on the Next Generation 7T scanner
   authors: DA Feinberg, S Torrisi, AJS Beckett, R Stirnberg, T Stöcker, P Ehses, et al.
-  venue: Proceedings of ISMRM, London, UK
+  venue: ISMRM
   year: 2022
 
 - type: abstract
@@ -315,40 +324,43 @@
 - type: abstract
   title: Evaluation of Single-Shot EPI with Sub-Millimeter Resolution FMRI on the Next-Generation 7T Brain Scanner
   authors: AJS Beckett, AT Vu, S Ahn, S Torrisi, JR Polimeni, E Yacoub, et al.
+  venue: ISMRM
   year: 2022
 
 - type: abstract
   title: Structural brain imaging with high-resolution 3D MRI on the Next-Generation 7T brain scanner
   authors: AJS Beckett, J Chen, S Gunamony, AT Vu, S Torrisi, C Liu, J Stockmann, et al.
+  venue: ISMRM
   year: 2022
 
 - type: abstract
   title: Design and development of a next-generation 7T human brain scanner with high-performance gradient coil and dense RF arrays
-  authors: DA Feinberg, P Dietz, C Liu, K Setsompop, P Mukherjee, LL Wald, AT Vu, et al.
-  venue: Proceedings of the 29th Annual Meeting of ISMRM, 562
+  authors: DA Feinberg, P Dietz, C Liu, K Setsompop, P Mukherjee, LL Wald, AT Vu, AJS Beckett, I Gonzalez Insua, M Schröder, S Stocker
+  venue: ISMRM
   year: 2021
 
 - type: abstract
   title: Combining BOLD and CBV for enhanced fMRI CNR
   authors: AT Vu, AJS Beckett, J Townsend, S Torrisi, DA Feinberg
+  venue: ISMRM
   year: 2021
 
 - type: abstract
   title: Evaluation of spin-echo generalized Slice Dithered Enhanced Resolution (gSLIDER) for high-resolution fMRI at 3T
   authors: AJS Beckett, S Torrisi, K Setsompop, DA Feinberg, AT Vu
-  venue: Proceedings of ISMRM 29, 2695
+  venue: ISMRM
   year: 2021
 
 - type: abstract
   title: 'Highly accelerated sub-millimeter resolution 3D GRASE with controlled T2 blurring in T2-weighted FMRI at 7T: feasibility study'
   authors: S Park, SJ Torrisi, JD Townsend, AJS Beckett, DA Feinberg
-  venue: Proceedings of the 28th Annual Meeting of ISMRM
+  venue: ISMRM
   year: 2020
 
 - type: abstract
   title: Sub-millimeter resolution compressed sensing GRASE for T2-weighted functional MRI at 7 Tesla
   authors: S Park, AJS Beckett, DA Feinberg
-  venue: Proceedings of the 27th Annual Meeting of ISMRM
+  venue: ISMRM
   year: 2019
 
 - type: abstract
@@ -360,53 +372,55 @@
 - type: abstract
   title: StImulus Locked K-space shuffling (SILK) for ultra-high resolution fMRI
   authors: AT Vu, AJS Beckett, DA Feinberg, P Mukherjee
+  venue: ISMRM
   year: 2018
 
 - type: abstract
   title: Dual reconstructions of SLIDER-XD for high spatial and temporal resolution resting state fMRI at 7T
   authors: AT Vu, AJS Beckett, DA Feinberg, P Mukherjee
+  venue: ISMRM
   year: 2018
 
 - type: abstract
   title: Blood-volume imaging using GRASE-VASO at ultra-high field for layer specific fMRI in human brain
   authors: T Dadakova, AJS Beckett, AT Vu, J Polimeni, DA Feinberg
-  venue: Proceedings of the 26th Annual Meeting of ISMRM
+  venue: ISMRM
   year: 2018
 
 - type: abstract
   title: A high density 24 channel array coil extendable to 48 channels for human cortical MRI at 7T
   authors: AJS Beckett, AT Vu, S Schillak, LL Wald, DA Feinberg
-  venue: Proceedings of the 25th Annual Meeting of ISMRM, 2654
+  venue: ISMRM
   year: 2017
 
 - type: abstract
   title: Assessment of coil arrays with small loop diameter at 7T for micron-scale resolution fMRI of human neocortex
   authors: AJS Beckett, AT Vu, B Keil, K Setsompop, LL Wald, S Schillak, DA Feinberg
-  venue: Proceedings of the 24th Annual Meeting of ISMRM
+  venue: ISMRM
   year: 2016
 
 - type: abstract
   title: Cine Phase Contrast Simultaneous Multi-Slice imaging of blood flow and CSF motion
   authors: DA Feinberg, AJS Beckett, AT Vu, L Chen
-  venue: Proceedings of ISMRM 24, 0320
+  venue: ISMRM
   year: 2016
 
 - type: abstract
   title: Velocity phase imaging with simultaneous multi-slice EPI reveals respiration driven motion in spinal CSF
   authors: AJS Beckett, L Chen, A Verma, DA Feinberg
-  venue: Proceedings of the 23rd Annual Meeting of ISMRM, 4445
+  venue: ISMRM
   year: 2015
 
 - type: abstract
   title: Background suppressed arterial spin labeling with simultaneous multi-slice echo planar imaging
   authors: L Chen, AJS Beckett, DA Feinberg
-  venue: Proceedings of ISMRM 23, 2951
+  vvenue: ISMRM
   year: 2015
 
 - type: abstract
   title: A novel design 20-channel head coil for cortical imaging with ultra-high resolution
   authors: AJS Beckett, L Chen, AT Vu, DA Feinberg
-  venue: Proceedings of ISMRM 23, 3167
+  venue: ISMRM
   year: 2015
 
 - type: abstract
@@ -418,13 +432,13 @@
 - type: abstract
   title: Arterial spin labeling with simultaneous multi-slice EPI compared to EPI and 3D GRASE
   authors: DA Feinberg, L Chen, AJS Beckett
-  venue: Proceedings of the 22nd Annual Meeting of ISMRM, 716
+  venue: ISMRM
   year: 2014
 
 - type: abstract
   title: 7D velocity phase imaging with zoomed simultaneous multi-slice EPI reveals respiration driven motion in brain and CSF
   authors: L Chen, AJS Beckett, A Verma, DA Feinberg
-  venue: Proceedings of the 22nd Annual Meeting of ISMRM, 1489
+  venue: ISMRM
   year: 2014
 
 - type: abstract
