@@ -554,6 +554,7 @@
   venue: Society for Neuroscience
   year: 2012
   link: 'https://www.abstractsonline.com/Plan/ViewAbstract.aspx?sKey=7764a0cc-8b09-401e-b3fa-a74ce61fb559&cKey=2035282b-1339-40fb-8b85-c1124b83b843&mKey=70007181-01c9-4de9-a0a2-eebfa14cd9f1'
+  pdf: /posters/beckett-et-al-SFN-2012.pdf
 
 - type: abstract
   title: Multivariate classification of motion direction using high field fMRI
@@ -562,7 +563,7 @@
   year: 2011
   link: 'https://jov.arvojournals.org/view/journals/jovi/11/11/article-p767.xml?articleid=2140314'
   doi: 10.1167/11.11.767
-  pdf: https://www.researchgate.net/profile/Alex-Beckett/publication/275436376_Multivariate_classification_of_motion_direction_using_high-field_fMRI/links/57bf15a308aeda1ec386a357/Multivariate-classification-of-motion-direction-using-high-field-fMRI.pdf
+  pdf: /posters/beckett-et-al-2011.pdf
 
 - type: abstract
   title: A tool for investigating orientation resolution in the human vision system
