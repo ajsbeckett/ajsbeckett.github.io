@@ -1,11 +1,7 @@
 ---
-title: "Hi, I'm Your Name"
+title: "Alexander JS Beckett"
 ---
 
-Welcome to my little corner of the internet. Edit this text in
-`content/_index.md` — it's plain Markdown.
-
-## About me
-
-- I work on interesting things
-- I like coffee, books, and long walks
+- Project Scientist in the Feinberg Lab in the Neuroscience Department of UC Berkeley.
+- High-resolution fMRI, diffusion MRI and other applications on the Next Generation (NexGen) 7T scanner.
+  
