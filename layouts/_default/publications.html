@@ -2,9 +2,11 @@
 <h1>{{ .Title }}</h1>
 {{ .Content }}
 {{ $all := hugo.Data.publications | default slice }}
-{{ $papers := slice }}{{ $abstracts := slice }}
+{{ $papers := slice }}{{ $abstracts := slice }}{{ $theses := slice }}
 {{ range $all }}
-  {{ if eq .type "abstract" }}{{ $abstracts = $abstracts | append . }}{{ else }}{{ $papers = $papers | append . }}{{ end }}
+  {{ if eq .type "abstract" }}{{ $abstracts = $abstracts | append . }}
+  {{ else if eq .type "thesis" }}{{ $theses = $theses | append . }}
+  {{ else }}{{ $papers = $papers | append . }}{{ end }}
 {{ end }}
 {{ with $papers }}
   <h2 class="pub-section">Papers</h2>
@@ -12,6 +14,10 @@
 {{ end }}
 {{ with $abstracts }}
   <h2 class="pub-section">Conference Abstracts</h2>
+  {{ partial "publist.html" . }}
+{{ end }}
+{{ with $theses }}
+  <h2 class="pub-section">Thesis</h2>
   {{ partial "publist.html" . }}
 {{ end }}
 {{ end }}
