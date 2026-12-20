@@ -204,19 +204,29 @@
   doi: 10.1016/j.visres.2010.04.003
 
 - type: abstract
+  title: Reassessment of Peripheral Nerve Stimulation thresholds for the Impulse model-optimized asymmetric head gradient coil
+  authors: DA Feinberg, SJ Ma, E Walker, AJS Beckett, D Rattenbacher, E Rummert, P Dietz, M Davids, N Boulant
+  venue: ISMRM
+  year: 2025
+  link: https://archive.ismrm.org/2025/3291.html
+  doi: 10.58530/2025/3291
+
+- type: abstract
   title: Functional imaging of hippocampal layers using VASO on the Next Generation (NexGen) 7T
   authors: S Häkkinen, AJS Beckett, E Walker, L Huber, DA Feinberg
   venue: ISMRM
   year: 2025
   link: https://archive.ismrm.org/2025/2338.html
+  doi: 10.58530/2025/2338
 
 - type: abstract
   title: Acquisition Optimization of Ultra-High Resolution Diffusion MRI for the Next-Generation 7T scanner
   authors: AT Vu, AV Avram, E Walker, KG Schilling, KN Magdoom, AJS Beckett, et al.
   venue: ISMRM
   year: 2025
-  link: 'https://archive.ismrm.org/2025/2152.html'
+  link: https://archive.ismrm.org/2025/2152.html
   pdf: https://www.researchgate.net/profile/Alexandru-Avram-7/publication/391903283_Acquisition_Optimization_of_Ultra-High_Resolution_Diffusion_MRI_for_the_Next-Generation_7T_scanner/links/682caff3be1b507dce8c4280/Acquisition-Optimization-of-Ultra-High-Resolution-Diffusion-MRI-for-the-Next-Generation-7T-scanner.pdf
+  doi: 10.58530/2025/2152
 
 - type: abstract
   title: Whole-cerebrum isotropic 1 mm Arterial Spin Labeling Perfusion at 7T with Improved Temporal Resolution
@@ -224,6 +234,7 @@
   venue: ISMRM
   year: 2025
   link: https://archive.ismrm.org/2025/3696.html
+  doi: 10.58530/2025/3696
 
 - type: abstract
   title: Ultrahigh-resolution, whole-brain MAP-MRI in vivo using the NexGen 7T scanner
@@ -232,6 +243,7 @@
   year: 2025
   link: https://archive.ismrm.org/2025/0318.html
   pdf: https://www.nichd.nih.gov/sites/default/files/inline-files/Vu_NextGen_2025.pdf
+  doi: 10.58530/2025/0318
 
 - type: abstract
   title: Universal Pulses Enable a One-Hour Clinical Neuroimaging Protocol at Submillimeter Resolution on the NextGen 7T
@@ -239,6 +251,7 @@
   venue: ISMRM
   year: 2025
   link: https://archive.ismrm.org/2025/0145.html
+  doi: 10.58530/2025/0145
 
 - type: abstract
   title: Whole-cerebrum Arterial Spin Labeling Perfusion at 7T with isotropic 1 mm and sub-millimeter resolution with 3D TFL-pCASL and Stack-of-Spirals
@@ -246,6 +259,7 @@
   venue: ISMRM
   year: 2025
   link: https://archive.ismrm.org/2025/0731.html
+  doi: 10.58530/2025/0731
 
 - type: abstract
   title: Development of GRASE Pulse Sequence with larger field of view for Mesoscale functional MRI on the Next Generation (NexGen) 7T scanner
@@ -253,6 +267,7 @@
   venue: ISMRM
   year: 2025
   link: https://archive.ismrm.org/2025/1258.html
+  doi: 10.58530/2025/1258
 
 - type: abstract
   title: Subject-specific head gradient PNS prediction using only demographics and head dimensions
@@ -260,6 +275,7 @@
   venue: ISMRM
   year: 2025
   link: https://archive.ismrm.org/2025/0183.html
+  doi: 10.58530/2025/0183
 
 - type: abstract
   title: 'In-vivo quantitative histology using 0.36-mm MR Fingerprinting: technical development'
@@ -267,6 +283,7 @@
   venue: ISMRM
   year: 2025
   link: https://archive.ismrm.org/2025/0271.html
+  doi: 10.58530/2025/0271
 
 - type: abstract
   title: Evaluation of performance gains combining high-density receive arrays with transceiver arrays for brain imaging at 7T
@@ -274,6 +291,7 @@
   venue: ISMRM
   year: 2024
   link: https://archive.ismrm.org/2024/3751.html
+  doi: 10.58530/2024/3751
 
 - type: abstract
   title: Submillimeter Whole-Brain VASO fMRI using a View-Sharing with Temporal Random Walk at 7 Tesla
@@ -281,6 +299,7 @@
   venue: ISMRM
   year: 2024
   link: https://archive.ismrm.org/2024/3421.html
+  doi: 10.58530/2024/3421
 
 - type: abstract
   title: Impact of third order shim coils on gradient-magnet interactions and gradient waveform fidelity
@@ -288,6 +307,7 @@
   venue: ISMRM
   year: 2024
   link: https://archive.ismrm.org/2024/0906_UpsKfdPvn.html
+  doi: 10.58530/2024/0906
 
 - type: abstract
   title: Reducing acoustic noise in head-only scanners with padding on the RF coil
@@ -295,6 +315,7 @@
   venue: ISMRM
   year: 2024
   link: https://archive.ismrm.org/2024/3734.html
+  doi: 10.58530/2024/3734
 
 - type: abstract
   title: Comparison at 7T of the Impulse head gradient and whole-body SC72 gradient transfer functions
@@ -302,6 +323,7 @@
   venue: ISMRM
   year: 2024
   link: https://archive.ismrm.org/2024/4073.html
+  doi: 10.58530/2024/4073
 
 - type: abstract
   title: 'Low spatial-frequency ripple artifacts in layer-fMRI EPI: Identification, cause, and mitigation strategies with Dual-polarity readout'
@@ -309,6 +331,7 @@
   venue: ISMRM
   year: 2023
   link: https://archive.ismrm.org/2023/1149.html
+  doi: 10.58530/2023/1149
 
 - type: abstract
   title: 'Rapid mesoscale 3D whole-brain MRF in the Next-Generation 7T brain scanner: challenges and advantages'
@@ -316,6 +339,7 @@
   venue: ISMRM
   year: 2023
   link: https://archive.ismrm.org/2023/1421.html
+  doi: 10.58530/2023/1421
 
 - type: abstract
   title: Pushing limits of spatial resolution in 3D EPI for fMRI on the NexGen 7T scanner
@@ -323,6 +347,7 @@
   venue: ISMRM
   year: 2023
   link: https://archive.ismrm.org/2023/3670.html
+  doi: 10.58530/2023/3670
 
 - type: abstract
   title: Whole brain layer-fMRI on the NexGen 7T scanner with high performance gradients and 64-channel receiver array
@@ -330,6 +355,7 @@
   venue: ISMRM
   year: 2023
   link: https://archive.ismrm.org/2023/0620.html
+  doi: 10.58530/2023/0620
 
 - type: abstract
   title: Whole-Brain Sub-Millimeter Resolution fMRI using 3D EPI Accelerated with Temporal Random Walk
@@ -337,6 +363,7 @@
   venue: ISMRM
   year: 2023
   link: https://archive.ismrm.org/2023/3295.html
+  doi: 10.58530/2023/3295
 
 - type: abstract
   title: Performance Evaluation of a 128-Channel head-only Receiver array at 7 Tesla
@@ -344,6 +371,7 @@
   venue: ISMRM
   year: 2023
   link: https://archive.ismrm.org/2023/1060.html
+  doi: 10.58530/2023/1060
 
 - type: abstract
   title: Utilizing High Performance Gradients to Image Human Brain Arterial Vasculature with High Resolution 7T Time-of-flight MR Angiography
@@ -351,6 +379,7 @@
   venue: ISMRM
   year: 2023
   link: https://archive.ismrm.org/2023/0778.html
+  doi: 10.58530/2023/0778
 
 - type: abstract
   title: Multi-Echo EPI performed on NexGen 7T scanner increases spatial resolution and shortens TE
@@ -358,6 +387,7 @@
   venue: ISMRM
   year: 2023
   link: https://archive.ismrm.org/2023/2218.html
+  doi: 10.58530/2023/2218
 
 - type: abstract
   title: Sub-0.1 microliter CBV fMRI on the Next Generation 7T scanner
@@ -365,6 +395,7 @@
   venue: ISMRM
   year: 2022
   link: https://archive.ismrm.org/2022/0397.html
+  doi: 10.58530/2022/0397
 
 - type: abstract
   title: Evaluation of high resolution diffusion MRI on the next-generation 7T scanner
@@ -372,6 +403,7 @@
   venue: ISMRM
   year: 2022
   link: https://archive.ismrm.org/2022/5036.html
+  doi: 10.58530/2022/5036
 
 - type: abstract
   title: Evaluation of Single-Shot EPI with Sub-Millimeter Resolution FMRI on the Next-Generation 7T Brain Scanner
@@ -379,6 +411,7 @@
   venue: ISMRM
   year: 2022
   link: https://archive.ismrm.org/2022/0258.html
+  doi: 10.58530/2022/0258
 
 - type: abstract
   title: Structural brain imaging with high-resolution 3D MRI on the Next-Generation 7T brain scanner
@@ -386,6 +419,7 @@
   venue: ISMRM
   year: 2022
   link: https://archive.ismrm.org/2022/2646.html
+  doi: 10.58530/2022/2646
 
 - type: abstract
   title: Design and development of a next-generation 7T human brain scanner with high-performance gradient coil and dense RF arrays
