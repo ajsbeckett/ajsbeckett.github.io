@@ -5,6 +5,14 @@
 # Author lists ending in "et al." were shortened by Google Scholar (your name appears in every list).
 
 - type: paper
+  title: Reliable automated tractometry of vertical occipital fasciculus sub-bundles
+  authors: J Kruper, NC Benson, M Visconti di Oleggio Castello, AT Vu, O Khegai, E Walker, AJS Beckett, D Feinberg, J Winawer, JD Yeatman, H Takemura, A Rokem
+  venue: bioRxiv (preprint)
+  year: 2026
+  link: https://www.biorxiv.org/content/10.64898/2026.12.16.774611v1
+  doi: 10.64898/2026.12.16.774611
+  
+- type: paper
   title: Next Generation 7 Tesla Arterial Spin Labeling With Rotated Spiral Acquisition Enables Mesoscale Resolution in 3D Brain Perfusion and Functional MRI
   authors: C Zhao, F Guo, Z Yang, X Shao, SJ Ma, AJS Beckett, AT Vu, DA Feinberg, et al.
   venue: Magnetic Resonance in Medicine 95 (5), 2702–2717
