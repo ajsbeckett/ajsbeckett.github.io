@@ -7,6 +7,7 @@
     <div class="pub-authors">{{ if $me }}{{ replace .authors $me (printf "<strong>%s</strong>" $me) | safeHTML }}{{ else }}{{ .authors }}{{ end }}</div>
     <div class="pub-venue">{{ with .venue }}<em>{{ . }}</em>, {{ end }}{{ .year }}</div>
     <div class="pub-links">
+      {{ with .link }}<a href="{{ . }}">Link</a>{{ end }}
       {{ with .pdf }}<a href="{{ . }}">PDF</a>{{ end }}
       {{ with .doi }}<a href="https://doi.org/{{ . }}">DOI</a>{{ end }}
       {{ with .code }}<a href="{{ . }}">Code</a>{{ end }}
