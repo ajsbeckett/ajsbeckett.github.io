@@ -553,14 +553,15 @@
   authors: AJS Beckett, J Peirce, S Francis, D Schluppeck
   venue: Society for Neuroscience
   year: 2012
-  link: ''
+  link: 'https://www.abstractsonline.com/Plan/ViewAbstract.aspx?sKey=7764a0cc-8b09-401e-b3fa-a74ce61fb559&cKey=2035282b-1339-40fb-8b85-c1124b83b843&mKey=70007181-01c9-4de9-a0a2-eebfa14cd9f1'
 
 - type: abstract
   title: Multivariate classification of motion direction using high field fMRI
   authors: AJS Beckett, J Peirce, S Francis, D Schluppeck
   venue: Vision Sciences Society
   year: 2011
-  link: ''
+  link: 'https://jov.arvojournals.org/view/journals/jovi/11/11/article-p767.xml?articleid=2140314'
+  doi: 10.1167/11.11.767
   pdf: https://www.researchgate.net/profile/Alex-Beckett/publication/275436376_Multivariate_classification_of_motion_direction_using_high-field_fMRI/links/57bf15a308aeda1ec386a357/Multivariate-classification-of-motion-direction-using-high-field-fMRI.pdf
 
 - type: abstract
@@ -568,4 +569,4 @@
   authors: L Bowns, AJS Beckett
   venue: European Conference on Visual Perception (ECVP)
   year: 2010
-  link: ''
+  link: 'https://www.yumpu.com/en/document/read/10227101/perception-ecvp-2010-abstract-supplement/143'
