@@ -33,6 +33,7 @@
   <footer>
     {{ with site.Params.email }}<a href="mailto:{{ . }}">Email</a>{{ end }}
     {{ with site.Params.github }} · <a href="https://github.com/{{ . }}">GitHub</a>{{ end }}
+    {{ with site.Params.orcid }} · <a href="https://orcid.org/{{ . }}">ORCID</a>{{ end }}
   </footer>
 </body>
 </html>
