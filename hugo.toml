@@ -8,6 +8,7 @@ title = "Alexander JS Beckett"
   email = "ajsbeckett@berkeley.edu"
   github = "ajsbeckett"
   authorName = "AJS Beckett"   # bolded in author lists
+  orcid = "0000-0002-7123-9559"
 
 [[menus.main]]
   name = "Home"
