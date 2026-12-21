@@ -9,6 +9,7 @@ title = "Alexander JS Beckett"
   github = "ajsbeckett"
   authorName = "AJS Beckett"   # bolded in author lists
   orcid = "0000-0002-7123-9559"
+  avatar = "images/profile.jpg"
 
 [[menus.main]]
   name = "Home"
