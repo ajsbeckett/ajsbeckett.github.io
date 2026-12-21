@@ -1,5 +1,10 @@
 {{ define "main" }}
-<h1>{{ .Title }}</h1>
-<p class="tagline">{{ site.Params.tagline }}</p>
+<header class="profile">
+  {{ with site.Params.avatar }}<img class="avatar" src="{{ . | relURL }}" alt="Photo of {{ site.Title }}">{{ end }}
+  <div>
+    <h1>{{ .Title }}</h1>
+    <p class="tagline">{{ site.Params.tagline }}</p>
+  </div>
+</header>
 {{ .Content }}
 {{ end }}
