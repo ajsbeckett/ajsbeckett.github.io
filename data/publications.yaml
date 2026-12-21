@@ -541,6 +541,7 @@
   venue: Society for Neuroscience
   year: 2015
   link: 'https://www.abstractsonline.com/Plan/ViewAbstract.aspx?sKey=ec83a235-5765-4897-9650-5a3db63164f3&cKey=32c4b82a-adb1-482d-8c39-cdb0af8c54b7&mKey=d0ff4555-8574-4fbb-b9d4-04eec8ba0c84'
+  pdf: /posters/Beckett_SFN_2015.pdf
 
 - type: abstract
   title: Arterial spin labeling with simultaneous multi-slice EPI compared to EPI and 3D GRASE
@@ -548,6 +549,7 @@
   venue: ISMRM
   year: 2014
   link: https://archive.ismrm.org/2014/0716.html
+  pdf: /posters/Chen_2014_1489.pdf
 
 - type: abstract
   title: 7D velocity phase imaging with zoomed simultaneous multi-slice EPI reveals respiration driven motion in brain and CSF
