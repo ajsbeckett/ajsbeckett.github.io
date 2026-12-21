@@ -549,7 +549,7 @@
   venue: ISMRM
   year: 2014
   link: https://archive.ismrm.org/2014/0716.html
-  pdf: /posters/Chen_2014_1489.pdf
+
 
 - type: abstract
   title: 7D velocity phase imaging with zoomed simultaneous multi-slice EPI reveals respiration driven motion in brain and CSF
@@ -557,6 +557,7 @@
   venue: ISMRM
   year: 2014
   link: https://archive.ismrm.org/2014/1489.html
+  pdf: /posters/Chen_2014_1489.pdf
 
 - type: abstract
   title: Multivariate classification of pattern-motion in human visual cortex using high-field fMRI
