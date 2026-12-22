@@ -287,6 +287,7 @@
   year: 2025
   link: https://archive.ismrm.org/2025/3291.html
   doi: 10.58530/2025/3291
+  image: images/pubs/feinberg-2025.png
 
 - type: abstract
   title: Functional imaging of hippocampal layers using VASO on the Next Generation (NexGen) 7T
@@ -295,6 +296,7 @@
   year: 2025
   link: https://archive.ismrm.org/2025/2338.html
   doi: 10.58530/2025/2338
+  image: images/pubs/hakkinen-2025.png
 
 - type: abstract
   title: Acquisition Optimization of Ultra-High Resolution Diffusion MRI for the Next-Generation 7T scanner
@@ -304,6 +306,7 @@
   link: https://archive.ismrm.org/2025/2152.html
   pdf: https://www.researchgate.net/profile/Alexandru-Avram-7/publication/391903283_Acquisition_Optimization_of_Ultra-High_Resolution_Diffusion_MRI_for_the_Next-Generation_7T_scanner/links/682caff3be1b507dce8c4280/Acquisition-Optimization-of-Ultra-High-Resolution-Diffusion-MRI-for-the-Next-Generation-7T-scanner.pdf
   doi: 10.58530/2025/2152
+  image: images/pubs/vu-2025.jpg
 
 - type: abstract
   title: Whole-cerebrum isotropic 1 mm Arterial Spin Labeling Perfusion at 7T with Improved Temporal Resolution
@@ -312,6 +315,7 @@
   year: 2025
   link: https://archive.ismrm.org/2025/3696.html
   doi: 10.58530/2025/3696
+  image: images/pubs/zhao-2025.jpg
 
 - type: abstract
   title: Ultrahigh-resolution, whole-brain MAP-MRI in vivo using the NexGen 7T scanner
@@ -321,6 +325,7 @@
   link: https://archive.ismrm.org/2025/0318.html
   pdf: https://www.nichd.nih.gov/sites/default/files/inline-files/Vu_NextGen_2025.pdf
   doi: 10.58530/2025/0318
+  image: images/pubs/avram-2025.jpg
 
 - type: abstract
   title: Universal Pulses Enable a One-Hour Clinical Neuroimaging Protocol at Submillimeter Resolution on the NextGen 7T
@@ -329,6 +334,7 @@
   year: 2025
   link: https://archive.ismrm.org/2025/0145.html
   doi: 10.58530/2025/0145
+  image: images/pubs/walker-2025.jpg
 
 - type: abstract
   title: Whole-cerebrum Arterial Spin Labeling Perfusion at 7T with isotropic 1 mm and sub-millimeter resolution with 3D TFL-pCASL and Stack-of-Spirals
@@ -337,6 +343,7 @@
   year: 2025
   link: https://archive.ismrm.org/2025/0731.html
   doi: 10.58530/2025/0731
+  image: images/pubs/zhao-2025.jpg
 
 - type: abstract
   title: Development of GRASE Pulse Sequence with larger field of view for Mesoscale functional MRI on the Next Generation (NexGen) 7T scanner
@@ -345,6 +352,7 @@
   year: 2025
   link: https://archive.ismrm.org/2025/1258.html
   doi: 10.58530/2025/1258
+  image: images/pubs/beckett-2025.jpg
 
 - type: abstract
   title: Subject-specific head gradient PNS prediction using only demographics and head dimensions
@@ -353,6 +361,7 @@
   year: 2025
   link: https://archive.ismrm.org/2025/0183.html
   doi: 10.58530/2025/0183
+  image: images/pubs/ertan-2025.jpg
 
 - type: abstract
   title: 'In-vivo quantitative histology using 0.36-mm MR Fingerprinting: technical development'
@@ -361,6 +370,7 @@
   year: 2025
   link: https://archive.ismrm.org/2025/0271.html
   doi: 10.58530/2025/0271
+  image: images/pubs/cao-2025.jpg
 
 - type: abstract
   title: Evaluation of performance gains combining high-density receive arrays with transceiver arrays for brain imaging at 7T
@@ -600,6 +610,8 @@
   venue: Society for Neuroscience
   year: 2016
   link: 'https://www.abstractsonline.com/pp8/index.html#!/4071/presentation/2822'
+  pdf: /posters/beckett_sfn_16.pdf
+  image: images/pubs/beckett-2016c.jpg
 
 - type: abstract
   title: 'Evaluation of SLIce Dithered Enhanced Resolution Simultaneous Multislice (SLIDER-SMS) for human fMRI at 3T'
@@ -656,6 +668,7 @@
   year: 2015
   link: 'https://www.abstractsonline.com/Plan/ViewAbstract.aspx?sKey=ec83a235-5765-4897-9650-5a3db63164f3&cKey=32c4b82a-adb1-482d-8c39-cdb0af8c54b7&mKey=d0ff4555-8574-4fbb-b9d4-04eec8ba0c84'
   pdf: /posters/Beckett_SFN_2015.pdf
+  image: images/pubs/beckett-2015c.jpg
 
 - type: abstract
   title: Arterial spin labeling with simultaneous multi-slice EPI compared to EPI and 3D GRASE
@@ -682,6 +695,7 @@
   year: 2012
   link: 'https://www.abstractsonline.com/Plan/ViewAbstract.aspx?sKey=7764a0cc-8b09-401e-b3fa-a74ce61fb559&cKey=2035282b-1339-40fb-8b85-c1124b83b843&mKey=70007181-01c9-4de9-a0a2-eebfa14cd9f1'
   pdf: /posters/beckett-et-al-SFN-2012.pdf
+  image: images/pubs/beckett-2012b.jpg
 
 - type: abstract
   title: Multivariate classification of motion direction using high field fMRI
@@ -691,6 +705,7 @@
   link: 'https://jov.arvojournals.org/view/journals/jovi/11/11/article-p767.xml?articleid=2140314'
   doi: 10.1167/11.11.767
   pdf: /posters/beckett-et-al-2011.pdf
+  image: images/pubs/beckett-2011.jpg
 
 - type: abstract
   title: A tool for investigating orientation resolution in the human vision system
