@@ -334,7 +334,7 @@
   year: 2025
   link: https://archive.ismrm.org/2025/0145.html
   doi: 10.58530/2025/0145
-  image: images/pubs/walker-2025.jpg
+  image: images/pubs/walker-2025.png
 
 - type: abstract
   title: Whole-cerebrum Arterial Spin Labeling Perfusion at 7T with isotropic 1 mm and sub-millimeter resolution with 3D TFL-pCASL and Stack-of-Spirals
@@ -352,7 +352,7 @@
   year: 2025
   link: https://archive.ismrm.org/2025/1258.html
   doi: 10.58530/2025/1258
-  image: images/pubs/beckett-2025.jpg
+  image: images/pubs/beckett-2025.png
 
 - type: abstract
   title: Subject-specific head gradient PNS prediction using only demographics and head dimensions
@@ -361,7 +361,7 @@
   year: 2025
   link: https://archive.ismrm.org/2025/0183.html
   doi: 10.58530/2025/0183
-  image: images/pubs/ertan-2025.jpg
+  image: images/pubs/ertan-2025.png
 
 - type: abstract
   title: 'In-vivo quantitative histology using 0.36-mm MR Fingerprinting: technical development'
