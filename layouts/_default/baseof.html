@@ -1,61 +1,42 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html>
+<!DOCTYPE html>
+<html lang="{{ site.Language.Locale }}">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta http-equiv="Content-Style-Type" content="text/css">
-  <title></title>
-  <meta name="Generator" content="Cocoa HTML Writer">
-  <meta name="CocoaVersion" content="2487.7">
-  <style type="text/css">
-    body {background-color: #101010}
-    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 18.0px 'Helvetica Neue'; color: #dfdfdf; -webkit-text-stroke: #dfdfdf}
-    span.s1 {font-kerning: none}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ site.Title }}</title>
+  <style>
+    body { max-width: 40rem; margin: 4rem auto; padding: 0 1.25rem;
+           font: 18px/1.6 system-ui, sans-serif; color: #222; background: #fdfdfb; }
+    h1 { margin-bottom: .2rem; }
+    .tagline { color: #666; margin-top: 0; }
+    a { color: #2563eb; }
+    footer { margin-top: 3rem; font-size: .9rem; color: #777; }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e5e5e5; background: #141414; } .tagline, footer { color: #999; } a { color: #7aa7ff; }
+    }
+    nav { margin-bottom: 2.5rem; } nav a { margin-right: 1rem; text-decoration: none; }
+    nav a.active { font-weight: 600; text-decoration: underline; }
+    .pub { margin: 0 0 1.4rem; } .pub-title { font-weight: 600; }
+    .pub-authors, .pub-venue { font-size: .95rem; }
+    .pub-links a { font-size: .85rem; margin-right: .6rem; border: 1px solid currentColor;
+                   border-radius: 4px; padding: 0 .35rem; text-decoration: none; }
+    .pub-section { margin-top: 2.5rem; padding-bottom: .3rem; border-bottom: 1px solid #ccc; }
+    .pub-year { margin: 1.5rem 0 .8rem; font-size: 1rem; color: #888; }
+    .profile { display: flex; align-items: center; gap: 1.5rem; margin-bottom: 1.5rem; }
+    .avatar { width: 140px; height: 140px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
+    @media (max-width: 480px) { .profile { flex-direction: column; text-align: center; } }
   </style>
 </head>
 <body>
-<p class="p1"><span class="s1">&lt;!DOCTYPE html&gt;</span></p>
-<p class="p1"><span class="s1">&lt;html lang="{{ site.Language.Locale }}"&gt;</span></p>
-<p class="p1"><span class="s1">&lt;head&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;meta charset="utf-8"&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;title&gt;{{ site.Title }}&lt;/title&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;style&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>body { max-width: 40rem; margin: 4rem auto; padding: 0 1.25rem;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">           </span>font: 18px/1.6 system-ui, sans-serif; color: #222; background: #fdfdfb; }</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>h1 { margin-bottom: .2rem; }</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.tagline { color: #666; margin-top: 0; }</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>a { color: #2563eb; }</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>footer { margin-top: 3rem; font-size: .9rem; color: #777; }</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>@media (prefers-color-scheme: dark) {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>body { color: #e5e5e5; background: #141414; } .tagline, footer { color: #999; } a { color: #7aa7ff; }</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>nav { margin-bottom: 2.5rem; } nav a { margin-right: 1rem; text-decoration: none; }</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>nav a.active { font-weight: 600; text-decoration: underline; }</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.pub { margin: 0 0 1.4rem; } .pub-title { font-weight: 600; }</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.pub-authors, .pub-venue { font-size: .95rem; }</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.pub-links a { font-size: .85rem; margin-right: .6rem; border: 1px solid currentColor;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                   </span>border-radius: 4px; padding: 0 .35rem; text-decoration: none; }</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.pub-section { margin-top: 2.5rem; padding-bottom: .3rem; border-bottom: 1px solid #ccc; }</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.pub-year { margin: 1.5rem 0 .8rem; font-size: 1rem; color: #888; }</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.profile { display: flex; align-items: center; gap: 1.5rem; margin-bottom: 1.5rem; }</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.avatar { width: 140px; height: 140px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>@media (max-width: 480px) { .profile { flex-direction: column; text-align: center; } }</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.cv-embed { width: 100%; height: 85vh; border: 1px solid #ccc; border-radius: 4px; }</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.cv-download { display: inline-block; padding: .3rem .8rem; border: 1px solid currentColor; border-radius: 4px; text-decoration: none; }</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</span></p>
-<p class="p1"><span class="s1">&lt;/head&gt;</span></p>
-<p class="p1"><span class="s1">&lt;body&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;nav&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{{ $current := . }}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{{ range site.Menus.main }}&lt;a href="{{ .URL | relURL }}"{{ if or ($current.IsMenuCurrent "main" .) (eq ($current.RelPermalink) (.URL | relURL)) }} class="active"{{ end }}&gt;{{ .Name }}&lt;/a&gt;{{ end }}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;/nav&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>{{ block "main" . }}{{ end }}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;footer&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{{ with site.Params.email }}&lt;a href="mailto:{{ . }}"&gt;Email&lt;/a&gt;{{ end }}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{{ with site.Params.github }} · &lt;a href="https://github.com/{{ . }}"&gt;GitHub&lt;/a&gt;{{ end }}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>{{ with site.Params.orcid }} · &lt;a href="https://orcid.org/{{ . }}"&gt;ORCID&lt;/a&gt;{{ end }}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;/footer&gt;</span></p>
-<p class="p1"><span class="s1">&lt;/body&gt;</span></p>
-<p class="p1"><span class="s1">&lt;/html&gt;</span></p>
+  <nav>
+    {{ $current := . }}
+    {{ range site.Menus.main }}<a href="{{ .URL | relURL }}"{{ if or ($current.IsMenuCurrent "main" .) (eq ($current.RelPermalink) (.URL | relURL)) }} class="active"{{ end }}>{{ .Name }}</a>{{ end }}
+  </nav>
+  {{ block "main" . }}{{ end }}
+  <footer>
+    {{ with site.Params.email }}<a href="mailto:{{ . }}">Email</a>{{ end }}
+    {{ with site.Params.github }} · <a href="https://github.com/{{ . }}">GitHub</a>{{ end }}
+    {{ with site.Params.orcid }} · <a href="https://orcid.org/{{ . }}">ORCID</a>{{ end }}
+  </footer>
 </body>
 </html>
