@@ -19,6 +19,7 @@
   year: 2026
   link: https://pmc.ncbi.nlm.nih.gov/articles/PMC12962204/
   doi: 10.1002/mrm.70265
+  image: images/pubs/zhao-2026a.jpg
 
 - type: paper
   title: Functional imaging of hippocampal layers using VASO and BOLD on the Next Generation (NexGen) 7T Scanner
@@ -36,6 +37,7 @@
   year: 2026
   link: https://doi.org/10.64898/2025.12.01.687254
   doi: 10.1016/j.mri.2026.110694
+  image: images/pubs/schilling-2026.jpg
 
 - type: paper
   title: Multiphasic myelination and dendritic growth modulate qMRI signals in human visual cortex
@@ -44,6 +46,7 @@
   year: 2026
   link: https://pmc.ncbi.nlm.nih.gov/articles/PMC13174596/
   doi: 10.64898/2026.05.03.722280
+  image: images/pubs/bacmeister-2026.jpg
 
 - type: paper
   title: Taking advantage of non-steady-state imaging to increase temporal SNR for fMRI
@@ -61,6 +64,7 @@
   year: 2025
   link: https://pmc.ncbi.nlm.nih.gov/articles/PMC12137764/
   doi: 10.1002/mrm.30489
+  image: images/pubs/huber-2025.jpg
 
 - type: paper
   title: Higher spatial resolution and sensitivity in whole brain functional MRI at 7T using 3D EPI accelerated with variable density CAIPI sampling and temporal random walk
@@ -69,6 +73,7 @@
   year: 2025
   link: https://pmc.ncbi.nlm.nih.gov/articles/PMC12140902/
   doi: 10.1002/mrm.30512
+  image: images/pubs/park-2025.jpg
 
 - type: paper
   title: Reassessment of peripheral nerve stimulation thresholds for the Impulse model-optimized asymmetric head gradient coil
@@ -77,6 +82,7 @@
   year: 2025
   link: https://pmc.ncbi.nlm.nih.gov/articles/PMC12202733/
   doi: 10.1002/mrm.30523
+  image: images/pubs/feinberg-2025b.jpg
 
 - type: paper
   title: 'Imaging joy with generalized slice dithered enhanced resolution and SWAT reconstruction: 3T high spatial–temporal resolution fMRI'
@@ -94,6 +100,7 @@
   year: 2025
   link: https://pmc.ncbi.nlm.nih.gov/articles/PMC13110358/
   doi: 10.1002/mrm.70234
+  image: images/pubs/cao-2025b.jpg
 
 - type: paper
   title: 'The possible influence of third-order shim coils on gradient–magnet interactions: an inter-field and inter-site study'
@@ -111,6 +118,7 @@
   year: 2024
   link: https://pmc.ncbi.nlm.nih.gov/articles/PMC12090899/
   doi: 10.1002/mrm.30211
+  image: images/pubs/boulant-2024b.jpg
 
 - type: paper
   title: Next-generation MRI scanner designed for ultra-high-resolution human brain imaging at 7 Tesla
@@ -128,6 +136,7 @@
   year: 2023
   link: https://pmc.ncbi.nlm.nih.gov/articles/PMC10543549/
   doi: 10.1002/mrm.29798
+  image: images/pubs/gruber-2023a.jpg
 
 - type: paper
   title: Peripheral nerve stimulation informed design of a high-performance asymmetric head gradient coil
@@ -136,6 +145,7 @@
   year: 2023
   link: ''
   doi: 10.1002/mrm.29668
+  image: images/pubs/davids-2023.jpg
 
 - type: paper
   title: 'Highly accelerated submillimeter resolution 3D GRASE with controlled T2 blurring in T2-weighted functional MRI at 7 Tesla: A feasibility study'
@@ -144,6 +154,7 @@
   year: 2021
   link: https://pmc.ncbi.nlm.nih.gov/articles/PMC8855518/
   doi: 10.1002/mrm.28589
+  image: images/pubs/park-2021.jpg
 
 - type: paper
   title: Comparison of BOLD and CBV using 3D EPI and 3D GRASE for cortical layer functional MRI at 7 T
@@ -152,6 +163,7 @@
   year: 2020
   link: https://pmc.ncbi.nlm.nih.gov/articles/PMC7721980/
   doi: 10.1002/mrm.28347
+  image: images/pubs/beckett-2020.jpg
 
 - type: paper
   title: Virtual slice concept for improved simultaneous multi-slice MRI employing an extended leakage constraint
@@ -160,6 +172,7 @@
   year: 2019
   link: https://pmc.ncbi.nlm.nih.gov/articles/PMC7688462/
   doi: 10.1002/mrm.27741
+  image: images/pubs/park-2019a.jpg
 
 - type: paper
   title: Pushing the limits of ultra-high resolution human brain imaging with SMS-EPI demonstrated for columnar level fMRI
@@ -195,6 +208,7 @@
   year: 2013
   link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4162886/
   doi: 10.1002/mrm.24994
+  image: images/pubs/feinberg-2013.jpg
 
 - type: paper
   title: Within-digit functional parcellation of Brodmann areas of the human primary somatosensory cortex using functional magnetic resonance imaging at 7 tesla
@@ -229,7 +243,7 @@
   venue: OHBM
   year: 2026
   link: 'https://ohbm.floq.live/event/ohbm-2026/posters-with-category?objectClass=timeslot&objectId=699463cdf6a6baba5f84d559&type=detail'
-  image: images/pubs/ryu-2029.png
+  image: images/pubs/ryu-2026.png
 
 - type: abstract
   title: 'Studying cortical networks using whole brain cerebral blood volume weighted imaging on the NexGen 7T'
