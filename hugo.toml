@@ -19,3 +19,7 @@ title = "Alexander JS Beckett"
   name = "Publications"
   url = "/publications/"
   weight = 2
+[[menus.main]]
+  name = "CV"
+  url = "/cv/"
+  weight = 3
