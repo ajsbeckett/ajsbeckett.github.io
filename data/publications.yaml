@@ -52,6 +52,7 @@
   year: 2026
   link: ''
   doi: 10.1038/s41592-025-02992-w
+  image: images/pubs/beckett-2026a.jpg
 
 - type: paper
   title: Short-term gradient imperfections in high-resolution EPI lead to Fuzzy Ripple artifacts
@@ -84,6 +85,7 @@
   year: 2025
   link: https://pmc.ncbi.nlm.nih.gov/articles/PMC12170577/
   doi: 10.3389/fnimg.2025.1537440
+  image: images/pubs/townsend-2025.jpg
 
 - type: paper
   title: In Vivo Meso-Scale Whole-Brain Quantitative Imaging With Tailored MRF on the NexGen 7T Scanner
@@ -100,6 +102,7 @@
   year: 2024
   link: https://pmc.ncbi.nlm.nih.gov/articles/PMC10995016/
   doi: 10.1007/s10334-023-01138-3
+  image: images/pubs/boulant-2024a.jpg
 
 - type: paper
   title: Acoustic noise reduction in the NexGen 7 T scanner
@@ -165,6 +168,7 @@
   year: 2018
   link: https://pmc.ncbi.nlm.nih.gov/articles/PMC5961953/
   doi: 10.1016/j.neuroimage.2017.02.020
+  image: images/pubs/feinberg-2018.jpg
 
 - type: paper
   title: Evaluation of slice dithered enhanced resolution simultaneous multislice (SLIDER-SMS) for human fMRI
@@ -173,6 +177,7 @@
   year: 2018
   link: https://pmc.ncbi.nlm.nih.gov/articles/PMC5547021/
   doi: 10.1016/j.neuroimage.2017.02.001
+  image: images/pubs/vu-2018a.jpg
 
 - type: paper
   title: Dynamics of respiratory and cardiac CSF motion revealed with real-time simultaneous multi-slice EPI velocity phase contrast imaging
@@ -181,6 +186,7 @@
   year: 2015
   link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4716739/
   doi: 10.1016/j.neuroimage.2015.07.073
+  image: images/pubs/chen-2015a.jpg
 
 - type: paper
   title: Arterial spin labeling with simultaneous multi-slice echo planar imaging
@@ -197,6 +203,7 @@
   year: 2012
   link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6621625/
   doi: 10.1523/jneurosci.2501-12.2012
+  image: images/pubs/sanchez-panchuelo-2012.jpg
 
 - type: paper
   title: Contribution of large scale biases in decoding of direction-of-motion from high-resolution fMRI data in human early visual cortex
@@ -205,6 +212,7 @@
   year: 2012
   link: ''
   doi: 10.1016/j.neuroimage.2012.07.066
+  image: images/pubs/beckett-2012a.jpg
 
 - type: paper
   title: An independent effect of spatial frequency on motion integration reveals orientation resolution
@@ -213,6 +221,7 @@
   year: 2010
   link: ''
   doi: 10.1016/j.visres.2010.04.003
+  image: images/pubs/bowns-2010a.jpg
 
 - type: abstract
   title: 'Accelerated 3D Zoomed GRASE for Mesoscale fMRI using Self-Supervised Reconstruction (DeepGRASE)'
@@ -360,6 +369,7 @@
   year: 2024
   link: https://archive.ismrm.org/2024/3751.html
   doi: 10.58530/2024/3751
+  image: images/pubs/gunamony-2024.jpg
 
 - type: abstract
   title: Submillimeter Whole-Brain VASO fMRI using a View-Sharing with Temporal Random Walk at 7 Tesla
@@ -368,6 +378,7 @@
   year: 2024
   link: https://archive.ismrm.org/2024/3421.html
   doi: 10.58530/2024/3421
+  image: images/pubs/park-2024.jpg
 
 - type: abstract
   title: Impact of third order shim coils on gradient-magnet interactions and gradient waveform fidelity
@@ -376,6 +387,7 @@
   year: 2024
   link: https://archive.ismrm.org/2024/0906_UpsKfdPvn.html
   doi: 10.58530/2024/0906
+  image: images/pubs/boulant-2024c.jpg
 
 - type: abstract
   title: Reducing acoustic noise in head-only scanners with padding on the RF coil
@@ -384,6 +396,7 @@
   year: 2024
   link: https://archive.ismrm.org/2024/3734.html
   doi: 10.58530/2024/3734
+  image: images/pubs/boulant-2024d.jpg
 
 - type: abstract
   title: Comparison at 7T of the Impulse head gradient and whole-body SC72 gradient transfer functions
@@ -392,6 +405,7 @@
   year: 2024
   link: https://archive.ismrm.org/2024/4073.html
   doi: 10.58530/2024/4073
+  image: images/pubs/le-ster-2024.jpg
 
 - type: abstract
   title: 'Low spatial-frequency ripple artifacts in layer-fMRI EPI: Identification, cause, and mitigation strategies with Dual-polarity readout'
@@ -400,6 +414,7 @@
   year: 2023
   link: https://archive.ismrm.org/2023/1149.html
   doi: 10.58530/2023/1149
+  image: images/pubs/huber-2023.jpg
 
 - type: abstract
   title: 'Rapid mesoscale 3D whole-brain MRF in the Next-Generation 7T brain scanner: challenges and advantages'
@@ -408,6 +423,7 @@
   year: 2023
   link: https://archive.ismrm.org/2023/1421.html
   doi: 10.58530/2023/1421
+  image: images/pubs/cao-2023.jpg
 
 - type: abstract
   title: Pushing limits of spatial resolution in 3D EPI for fMRI on the NexGen 7T scanner
@@ -416,6 +432,7 @@
   year: 2023
   link: https://archive.ismrm.org/2023/3670.html
   doi: 10.58530/2023/3670
+  image: images/pubs/beckett-2023a.jpg
 
 - type: abstract
   title: Whole brain layer-fMRI on the NexGen 7T scanner with high performance gradients and 64-channel receiver array
@@ -424,6 +441,7 @@
   year: 2023
   link: https://archive.ismrm.org/2023/0620.html
   doi: 10.58530/2023/0620
+  image: images/pubs/beckett-2023b.jpg
 
 - type: abstract
   title: Whole-Brain Sub-Millimeter Resolution fMRI using 3D EPI Accelerated with Temporal Random Walk
@@ -432,6 +450,7 @@
   year: 2023
   link: https://archive.ismrm.org/2023/3295.html
   doi: 10.58530/2023/3295
+  image: images/pubs/park-2023.jpg
 
 - type: abstract
   title: Performance Evaluation of a 128-Channel head-only Receiver array at 7 Tesla
@@ -440,6 +459,7 @@
   year: 2023
   link: https://archive.ismrm.org/2023/1060.html
   doi: 10.58530/2023/1060
+  image: images/pubs/gruber-2023b.jpg
 
 - type: abstract
   title: Utilizing High Performance Gradients to Image Human Brain Arterial Vasculature with High Resolution 7T Time-of-flight MR Angiography
@@ -448,6 +468,7 @@
   year: 2023
   link: https://archive.ismrm.org/2023/0778.html
   doi: 10.58530/2023/0778
+  image: images/pubs/ma-2023.jpg
 
 - type: abstract
   title: Multi-Echo EPI performed on NexGen 7T scanner increases spatial resolution and shortens TE
@@ -456,6 +477,7 @@
   year: 2023
   link: https://archive.ismrm.org/2023/2218.html
   doi: 10.58530/2023/2218
+  image: images/pubs/beckett-2023c.jpg
 
 - type: abstract
   title: Sub-0.1 microliter CBV fMRI on the Next Generation 7T scanner
@@ -464,6 +486,7 @@
   year: 2022
   link: https://archive.ismrm.org/2022/0397.html
   doi: 10.58530/2022/0397
+  image: images/pubs/feinberg-2022.jpg
 
 - type: abstract
   title: Evaluation of high resolution diffusion MRI on the next-generation 7T scanner
@@ -472,6 +495,7 @@
   year: 2022
   link: https://archive.ismrm.org/2022/5036.html
   doi: 10.58530/2022/5036
+  image: images/pubs/vu-2022.jpg
 
 - type: abstract
   title: Evaluation of Single-Shot EPI with Sub-Millimeter Resolution FMRI on the Next-Generation 7T Brain Scanner
@@ -480,6 +504,7 @@
   year: 2022
   link: https://archive.ismrm.org/2022/0258.html
   doi: 10.58530/2022/0258
+  image: images/pubs/beckett-2022a.jpg
 
 - type: abstract
   title: Structural brain imaging with high-resolution 3D MRI on the Next-Generation 7T brain scanner
@@ -488,6 +513,7 @@
   year: 2022
   link: https://archive.ismrm.org/2022/2646.html
   doi: 10.58530/2022/2646
+  image: images/pubs/beckett-2022b.jpg
 
 - type: abstract
   title: Design and development of a next-generation 7T human brain scanner with high-performance gradient coil and dense RF arrays
@@ -495,6 +521,7 @@
   venue: ISMRM
   year: 2021
   link: https://archive.ismrm.org/2021/0562.html
+  image: images/pubs/feinberg-2021.jpg
 
 - type: abstract
   title: Combining BOLD and CBV for enhanced fMRI CNR
@@ -502,6 +529,7 @@
   venue: ISMRM
   year: 2021
   link: https://archive.ismrm.org/2021/3374.html
+  image: images/pubs/vu-2021.jpg
 
 - type: abstract
   title: Evaluation of spin-echo generalized Slice Dithered Enhanced Resolution (gSLIDER) for high-resolution fMRI at 3T
@@ -509,6 +537,7 @@
   venue: ISMRM
   year: 2021
   link: https://archive.ismrm.org/2021/2695.html
+  image: images/pubs/beckett-2021.jpg
 
 - type: abstract
   title: 'Highly accelerated sub-millimeter resolution 3D GRASE with controlled T2 blurring in T2-weighted FMRI at 7T: feasibility study'
@@ -516,6 +545,7 @@
   venue: ISMRM
   year: 2020
   link: https://archive.ismrm.org/2020/1225.html
+  image: images/pubs/park-2020.jpg
 
 - type: abstract
   title: Sub-millimeter resolution compressed sensing GRASE for T2-weighted functional MRI at 7 Tesla
@@ -523,6 +553,7 @@
   venue: ISMRM
   year: 2019
   link: https://archive.ismrm.org/2019/3934.html
+  image: images/pubs/park-2019b.jpg
 
 - type: abstract
   title: Non-invasive mapping of acoustic-phonetic speech features in human superior temporal gyrus using ultra-high field 7T fMRI
@@ -537,6 +568,7 @@
   venue: ISMRM
   year: 2018
   link: https://archive.ismrm.org/2018/5447.html
+  image: images/pubs/vu-2018b.jpg
 
 - type: abstract
   title: Dual reconstructions of SLIDER-XD for high spatial and temporal resolution resting state fMRI at 7T
@@ -544,6 +576,7 @@
   venue: ISMRM
   year: 2018
   link: https://archive.ismrm.org/2018/5446.html
+  image: images/pubs/vu-2018c.jpg
 
 - type: abstract
   title: Blood-volume imaging using GRASE-VASO at ultra-high field for layer specific fMRI in human brain
@@ -551,6 +584,7 @@
   venue: ISMRM
   year: 2018
   link: https://archive.ismrm.org/2018/0709.html
+  image: images/pubs/dadakova-2018.jpg
 
 - type: abstract
   title: A high density 24 channel array coil extendable to 48 channels for human cortical MRI at 7T
@@ -558,6 +592,7 @@
   venue: ISMRM
   year: 2017
   link: https://archive.ismrm.org/2017/2654.html
+  image: images/pubs/beckett-2017.jpg
 
 - type: abstract
   title: 'Array coils for ultra-high resolution columnar imaging in visual cortex'
@@ -572,6 +607,7 @@
   venue: ISMRM
   year: 2016
   link: 'https://archive.ismrm.org/2016/0942.html'
+  image: images/pubs/vu-2016.jpg
 
 - type: abstract
   title: Assessment of coil arrays with small loop diameter at 7T for micron-scale resolution fMRI of human neocortex
@@ -579,6 +615,7 @@
   venue: ISMRM
   year: 2016
   link: https://archive.ismrm.org/2016/3519.html
+  image: images/pubs/beckett-2016b.jpg
 
 - type: abstract
   title: Cine Phase Contrast Simultaneous Multi-Slice imaging of blood flow and CSF motion
@@ -586,6 +623,7 @@
   venue: ISMRM
   year: 2016
   link: https://archive.ismrm.org/2016/0320.html
+  image: images/pubs/feinberg-2016.jpg
 
 - type: abstract
   title: Velocity phase imaging with simultaneous multi-slice EPI reveals respiration driven motion in spinal CSF
@@ -593,6 +631,7 @@
   venue: ISMRM
   year: 2015
   link: https://archive.ismrm.org/2015/4445.html
+  image: images/pubs/beckett-2015a.jpg
 
 - type: abstract
   title: Background suppressed arterial spin labeling with simultaneous multi-slice echo planar imaging
@@ -600,6 +639,7 @@
   venue: ISMRM
   year: 2015
   link: https://archive.ismrm.org/2015/2951.html
+  image: images/pubs/chen-2015b.jpg
 
 - type: abstract
   title: A novel design 20-channel head coil for cortical imaging with ultra-high resolution
@@ -607,6 +647,7 @@
   venue: ISMRM
   year: 2015
   link: https://archive.ismrm.org/2015/3167.html
+  image: images/pubs/beckett-2015b.jpg
 
 - type: abstract
   title: Novel coil designs for ultra-high resolution cortical fMRI at 7T
@@ -622,6 +663,7 @@
   venue: ISMRM
   year: 2014
   link: https://archive.ismrm.org/2014/0716.html
+  image: images/pubs/feinberg-2014.jpg
 
 
 - type: abstract
@@ -631,6 +673,7 @@
   year: 2014
   link: https://archive.ismrm.org/2014/1489.html
   pdf: /posters/Chen_2014_1489.pdf
+  image: images/pubs/chen-2014.jpg
 
 - type: abstract
   title: Multivariate classification of pattern-motion in human visual cortex using high-field fMRI
