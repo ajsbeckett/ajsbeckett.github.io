@@ -2,7 +2,9 @@
 {{ $prev := 0 }}
 {{ range sort . "year" "desc" }}
   {{ if ne .year $prev }}<h3 class="pub-year">{{ .year }}</h3>{{ $prev = .year }}{{ end }}
-  <div class="pub">
+  <div class="pub{{ if .image }} has-image{{ end }}">
+    {{ with .image }}<img class="pub-thumb" src="{{ . | relURL }}" alt="" loading="lazy">{{ end }}
+    <div class="pub-body">
     <div class="pub-title">{{ .title }}</div>
     <div class="pub-authors">{{ if $me }}{{ replace .authors $me (printf "<strong>%s</strong>" $me) | safeHTML }}{{ else }}{{ .authors }}{{ end }}</div>
     <div class="pub-venue">{{ with .venue }}<em>{{ . }}</em>, {{ end }}{{ .year }}</div>
@@ -13,6 +15,7 @@
       {{ with .code }}<a href="{{ . }}">Code</a>{{ end }}
       {{ with .slides }}<a href="{{ . }}">Slides</a>{{ end }}
       {{ with .poster }}<a href="{{ . }}">Poster</a>{{ end }}
+    </div>
     </div>
   </div>
 {{ end }}
