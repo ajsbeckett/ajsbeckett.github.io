@@ -116,6 +116,7 @@
   year: 2023
   link: https://pmc.ncbi.nlm.nih.gov/articles/PMC10703687/
   doi: 10.1038/s41592-023-02068-7
+  Images: images/pubs/feinberg-2023.png
 
 - type: paper
   title: A 128-channel receive array for cortical brain imaging at 7 T
