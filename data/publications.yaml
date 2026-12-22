@@ -244,6 +244,8 @@
   year: 2026
   link: ''
   pdf: https://ajsbeckett.github.io/publications/beckett-ismrm-2026/Beckett-505-04-003.pdf
+  image: images/pubs/beckett-2026.png
+
 
 - type: abstract
   title: 'Evaluation of Ultra-high b-value diffusion MRI on the NexGen 7T scanner with high-performance head gradients'
@@ -251,6 +253,7 @@
   venue: ISMRM
   year: 2026
   link: ''
+  image: images/pubs/feinberg-2026.png
 
 - type: abstract
   title: 'High-Resolution Intrinsic MRE of the Human Brain on the NexGen7T with an Anisotropic, Viscoelastic Tissue Model'
@@ -258,6 +261,7 @@
   venue: ISMRM
   year: 2026
   link: ''
+  image: images/pubs/magdoom-2026.png
 
 - type: abstract
   title: 'High-fidelity mesoscale diffusion MRI at NexGen 7T using gSlider with integrated B₁⁺ and T₁ correction'
@@ -265,6 +269,7 @@
   venue: ISMRM
   year: 2026
   link: ''
+  image: images/pubs/zhou-2026.png
 
 - type: abstract
   title: 'Next Generation 7T Arterial Spin Labeling with Rotated Spiral Acquisition Enables Mesoscale Perfusion and fMRI'
@@ -272,6 +277,7 @@
   venue: ISMRM
   year: 2026
   link: ''
+  image: images/pubs/zhao-2026.png
 
 - type: abstract
   title: 'Whole-brain, cerebral blood volume weighted imaging of cortical networks using the Next Generation (NexGen) 7T scanner'
@@ -571,6 +577,7 @@
   venue: Society for Neuroscience
   year: 2019
   link: 'https://www.abstractsonline.com/pp8/#!/7883/presentation/49261'
+  image: images/pubs/townsend-2019.jpg
 
 - type: abstract
   title: StImulus Locked K-space shuffling (SILK) for ultra-high resolution fMRI
