@@ -213,6 +213,63 @@
   doi: 10.1016/j.visres.2010.04.003
 
 - type: abstract
+  title: 'Accelerated 3D Zoomed GRASE for Mesoscale fMRI using Self-Supervised Reconstruction (DeepGRASE)'
+  authors: H Ryu, S Häkkinen, AJS Beckett, E Walker, DA Feinberg, S Park
+  venue: OHBM
+  year: 2026
+  link: 'https://ohbm.floq.live/event/ohbm-2026/posters-with-category?objectClass=timeslot&objectId=699463cdf6a6baba5f84d559&type=detail'
+
+- type: abstract
+  title: 'Studying cortical networks using whole brain cerebral blood volume weighted imaging on the NexGen 7T'
+  authors: AJS Beckett, S Häkkinen, E Walker, O Khegai, AT Vu, R Huber, DA Feinberg
+  venue: OHBM
+  year: 2026
+  link: 'https://ohbm.floq.live/event/ohbm-2026/posters-with-category?objectClass=timeslot&objectId=699463cdf6a6baba5f84d123&type=detail'
+
+- type: abstract
+  title: 'Whole-brain, cerebral blood volume weighted imaging optimized for the study of cortical networks on NexGen 7T scanner'
+  authors: AJS Beckett, S Häkkinen, E Walker, O Khegai, AT Vu, R Huber, DA Feinberg
+  venue: ISMRM
+  year: 2026
+  link: ''
+  pdf: https://ajsbeckett.github.io/publications/beckett-ismrm-2026/Beckett-505-04-003.pdf
+
+- type: abstract
+  title: 'Evaluation of Ultra-high b-value diffusion MRI on the NexGen 7T scanner with high-performance head gradients'
+  authors: DA Feinberg, E Walker, O Khegai, AJS Beckett, AT Vu
+  venue: ISMRM
+  year: 2026
+  link: ''
+
+- type: abstract
+  title: 'High-Resolution Intrinsic MRE of the Human Brain on the NexGen7T with an Anisotropic, Viscoelastic Tissue Model'
+  authors: KN Magdoom, O Khegai, E Walker, AJS Beckett, A Avram, DA Feinberg, AT Vu, P Basser
+  venue: ISMRM
+  year: 2026
+  link: ''
+
+- type: abstract
+  title: 'High-fidelity mesoscale diffusion MRI at NexGen 7T using gSlider with integrated B₁⁺ and T₁ correction'
+  authors: J Zhou, X Cao, Z Zhu, Y Qian, M Gao, O Khegai, E Walker, AJS Beckett, Y Yang, K Setsompop, DA Feinberg, AT Vu, C Liao
+  venue: ISMRM
+  year: 2026
+  link: ''
+
+- type: abstract
+  title: 'Next Generation 7T Arterial Spin Labeling with Rotated Spiral Acquisition Enables Mesoscale Perfusion and fMRI'
+  authors: C Zhao, F Guo, Z Yang, X Shao, S Ma, AJS Beckett, AT Vu, DA Feinberg, D Wang
+  venue: ISMRM
+  year: 2026
+  link: ''
+
+- type: abstract
+  title: 'Whole-brain, cerebral blood volume weighted imaging of cortical networks using the Next Generation (NexGen) 7T scanner'
+  authors: E Walker, AJS Beckett, S Häkkinen, AT Vu, R Huber, DA Feinberg
+  venue: Society for Neuroscience
+  year: 2025
+  link: ''
+
+- type: abstract
   title: Reassessment of Peripheral Nerve Stimulation thresholds for the Impulse model-optimized asymmetric head gradient coil
   authors: DA Feinberg, SJ Ma, E Walker, AJS Beckett, D Rattenbacher, E Rummert, P Dietz, M Davids, N Boulant
   venue: ISMRM
@@ -499,6 +556,20 @@
   venue: ISMRM
   year: 2017
   link: https://archive.ismrm.org/2017/2654.html
+
+- type: abstract
+  title: 'Array coils for ultra-high resolution columnar imaging in visual cortex'
+  authors: AJS Beckett, AT Vu, S Schillak, DA Feinberg
+  venue: Society for Neuroscience
+  year: 2016
+  link: 'https://www.abstractsonline.com/pp8/index.html#!/4071/presentation/2822'
+
+- type: abstract
+  title: 'Evaluation of SLIce Dithered Enhanced Resolution Simultaneous Multislice (SLIDER-SMS) for human fMRI at 3T'
+  authors: AT Vu, AJS Beckett, K Setsompop, DA Feinberg
+  venue: ISMRM
+  year: 2016
+  link: 'https://archive.ismrm.org/2016/0942.html'
 
 - type: abstract
   title: Assessment of coil arrays with small loop diameter at 7T for micron-scale resolution fMRI of human neocortex
