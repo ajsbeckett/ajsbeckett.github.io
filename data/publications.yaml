@@ -261,7 +261,7 @@
   venue: ISMRM
   year: 2026
   link: ''
-  image: images/pubs/magdoom-2026.png
+  image: images/pubs/magdoom-2026.jpg
 
 - type: abstract
   title: 'High-fidelity mesoscale diffusion MRI at NexGen 7T using gSlider with integrated B₁⁺ and T₁ correction'
@@ -277,7 +277,7 @@
   venue: ISMRM
   year: 2026
   link: ''
-  image: images/pubs/zhao-2026.png
+  image: images/pubs/zhao-2026.jpeg
 
 - type: abstract
   title: 'Whole-brain, cerebral blood volume weighted imaging of cortical networks using the Next Generation (NexGen) 7T scanner'
